@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spese">
+<meta name="theme-color" content="#F1F3F8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<title>Spese</title>
+</head>
+<body>
+<main>
+ <div class="top" id="top">
+  <div class="nav">
+   <button id="prev" aria-label="Mese precedente"><i class="fa-solid fa-chevron-left"></i></button>
+   <div class="month" id="mlabel"></div>
+   <button id="next" aria-label="Mese successivo"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+ </div>
+ <div id="view"></div>
+</main>
+
+<button class="fab" id="add" aria-label="Aggiungi spesa"><i class="fa-solid fa-plus"></i></button>
+<nav class="tabbar">
+ <a href="#/panoramica" data-r="panoramica"><i class="fa-solid fa-chart-pie"></i>Panoramica</a>
+ <a href="#/movimenti" data-r="movimenti"><i class="fa-solid fa-list"></i>Movimenti</a>
+ <a href="#/dati" data-r="dati"><i class="fa-solid fa-database"></i>Dati</a>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+ <div class="grab"></div>
+ <input class="amt" id="amt" inputmode="decimal" placeholder="0,00 €" autocomplete="off">
+ <div class="chips" id="chips"></div>
+ <input class="f" id="date" type="date">
+ <input class="f" id="desc" type="text" placeholder="Nota (facoltativa)" maxlength="80">
+ <button class="btn" id="save">Salva spesa</button>
+ <button class="btn del" id="del" hidden><i class="fa-solid fa-trash"></i> Elimina spesa</button>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
